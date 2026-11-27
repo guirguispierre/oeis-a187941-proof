@@ -55,7 +55,7 @@ Thus `a(n)` cannot equal `2^n` for composite `n`. Equivalently, if `a(n)=2^n`, t
 
 ## Finite check
 
-`verify.py` demonstrates the construction exactly for composite `n <= 500` and independently recomputes the first 43 displayed OEIS terms by divisor enumeration. Run:
+`verify.py` demonstrates the construction exactly for composite `n <= 500` and independently recomputes the first 20 displayed OEIS terms by divisor enumeration. Run:
 
 ```sh
 python3 verify.py
